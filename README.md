@@ -2,7 +2,7 @@
 
 Can a simple, explainable model recognise speed-limit signs as well as a deep neural network? This project tests that on the German Traffic Sign Recognition Benchmark (GTSRB) and uses SHAP and Grad-CAM++ to look inside the models.
 
-Course project, MSc Human-Centred AI, TU Dublin (HCAIM CA3). This repository holds my notebook. A group report on the same topic was written by a team of four.
+Course project, MSc Human-Centred AI, TU Dublin (HCAIM CA3). This repository holds my notebook.
 
 ## The task
 Binary classification: is the sign a **speed-limit sign** or **not**?
@@ -67,7 +67,7 @@ Sensitivity is the share of real speed-limit signs that the model finds. Specifi
 Run it on your own computer instead? Use `pip install -r requirements.txt` and change `DATA_DIR` in the notebook.
 
 ## Data
-German Traffic Sign Recognition Benchmark (GTSRB), downloaded from Kaggle: `[meowmeowmeowmeowmeow/gtsrb-german-traffic-sign](https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)`. Original source: Stallkamp et al., Institut für Neuroinformatik, Ruhr-Universität Bochum. Check the licence on the dataset page. The images are not stored in this repository.
+German Traffic Sign Recognition Benchmark (GTSRB), downloaded from Kaggle: `(https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)`. Original source: Stallkamp et al., Institut für Neuroinformatik, Ruhr-Universität Bochum.
 
 ## Tech
 Python · NumPy · Pandas · Scikit-learn · Scikit-image (HOG) · OpenCV · TensorFlow / Keras · TensorFlow Lite · SHAP · Matplotlib · Seaborn

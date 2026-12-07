@@ -67,7 +67,7 @@ Sensitivity is the share of real speed-limit signs that the model finds. Specifi
 Run it on your own computer instead? Use `pip install -r requirements.txt` and change `DATA_DIR` in the notebook.
 
 ## Data
-German Traffic Sign Recognition Benchmark (GTSRB), downloaded from Kaggle: `meowmeowmeowmeowmeow/gtsrb-german-traffic-sign`. Original source: Stallkamp et al., Institut für Neuroinformatik, Ruhr-Universität Bochum. Check the licence on the dataset page. The images are not stored in this repository.
+German Traffic Sign Recognition Benchmark (GTSRB), downloaded from Kaggle: `[meowmeowmeowmeowmeow/gtsrb-german-traffic-sign](https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)`. Original source: Stallkamp et al., Institut für Neuroinformatik, Ruhr-Universität Bochum. Check the licence on the dataset page. The images are not stored in this repository.
 
 ## Tech
 Python · NumPy · Pandas · Scikit-learn · Scikit-image (HOG) · OpenCV · TensorFlow / Keras · TensorFlow Lite · SHAP · Matplotlib · Seaborn
